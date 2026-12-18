@@ -3,7 +3,7 @@ import CutscenePlayer from '../systems/CutscenePlayer.js';
 import smokeCutscene from '../data/cutscenes/smoke.json';
 
 // 언덕 마을 데모(임시 그래픽).
-// 좌우 이동(← → 또는 A D), 언덕 위 표시된 자리에서 E로 담배를 피우고 다시 E로 멈춘다.
+// 좌우 이동(← → 또는 A D), 언덕 위 표시된 자리에서 E로 담배를 피우고 다시 E로 멈춘다. Tab은 전투 연습장.
 
 const WORLD_W = 960;
 const WORLD_H = 400;
@@ -116,8 +116,10 @@ export default class HillScene extends Phaser.Scene {
   }
 
   setupInput() {
-    this.keys = this.input.keyboard.addKeys('LEFT,RIGHT,A,D,E');
+    this.keys = this.input.keyboard.addKeys('LEFT,RIGHT,A,D,E,TAB');
+    this.input.keyboard.addCapture('TAB');
     this.keys.E.on('down', () => this.onInteract());
+    this.keys.TAB.on('down', () => this.scene.start('Combat'));
   }
 
   onInteract() {

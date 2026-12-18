@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import BootScene from './scenes/BootScene.js';
 import HillScene from './scenes/HillScene.js';
+import CombatScene from './scenes/CombatScene.js';
 
 // 내부 해상도. 도트 게임이라 작게 그리고 화면에 맞춰 정수 배율 느낌으로 키운다.
 export const GAME_WIDTH = 480;
@@ -22,7 +23,7 @@ const config = {
     default: 'arcade',
     arcade: { gravity: { y: 0 }, debug: false },
   },
-  scene: [BootScene, HillScene],
+  scene: [BootScene, CombatScene, HillScene],
 };
 
 new Phaser.Game(config);
