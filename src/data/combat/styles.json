@@ -1,0 +1,41 @@
+{
+  "_설명": "시간 단위는 ms. hitbox는 주인공 발밑 중심 기준(x는 바라보는 방향으로 +, y는 위가 -). comboWindow는 그 공격 시작부터 잰 다음 입력 판정 창.",
+  "bonus": {
+    "perfect": 1.5,
+    "good": 1.0,
+    "swap": 1.2
+  },
+  "order": ["sword", "fist", "tao"],
+  "styles": {
+    "sword": {
+      "name": "장검",
+      "color": "#cfd6e0",
+      "attacks": [
+        { "id": "sword_1", "name": "베기", "damage": 8, "startup": 70, "active": 90, "duration": 330, "hitbox": { "x": 4, "y": -27, "w": 30, "h": 24 }, "knockback": 4, "hitstop": 50, "shake": 0, "fx": "slash", "sfx": "sword_swing", "hitSfx": "sword_hit", "comboWindow": { "start": 170, "perfectStart": 220, "perfectEnd": 285, "end": 460 } },
+        { "id": "sword_2", "name": "올려베기", "damage": 9, "startup": 70, "active": 90, "duration": 340, "hitbox": { "x": 4, "y": -30, "w": 30, "h": 28 }, "knockback": 4, "hitstop": 50, "shake": 0, "fx": "slash_up", "sfx": "sword_swing", "hitSfx": "sword_hit", "comboWindow": { "start": 170, "perfectStart": 220, "perfectEnd": 285, "end": 460 } },
+        { "id": "sword_3", "name": "내려찍기", "damage": 14, "startup": 110, "active": 100, "duration": 440, "hitbox": { "x": 4, "y": -30, "w": 34, "h": 30 }, "knockback": 12, "hitstop": 85, "shake": 0.004, "fx": "slash_down", "sfx": "sword_swing", "hitSfx": "sword_hit_heavy", "comboWindow": { "start": 230, "perfectStart": 290, "perfectEnd": 360, "end": 560 } }
+      ],
+      "skill": { "id": "sword_skill", "name": "일섬", "damage": 22, "startup": 140, "active": 140, "duration": 560, "dash": 64, "hitbox": { "x": -20, "y": -26, "w": 56, "h": 22 }, "knockback": 18, "hitstop": 120, "shake": 0.008, "fx": "dash_slash", "sfx": "sword_dash", "hitSfx": "sword_hit_heavy" }
+    },
+    "fist": {
+      "name": "무투",
+      "color": "#c8322a",
+      "attacks": [
+        { "id": "fist_1", "name": "잽", "damage": 5, "startup": 40, "active": 60, "duration": 230, "hitbox": { "x": 4, "y": -24, "w": 18, "h": 14 }, "knockback": 2, "hitstop": 35, "shake": 0, "fx": "punch", "sfx": "punch_swing", "hitSfx": "punch_hit", "comboWindow": { "start": 110, "perfectStart": 140, "perfectEnd": 190, "end": 330 } },
+        { "id": "fist_2", "name": "훅", "damage": 6, "startup": 40, "active": 60, "duration": 230, "hitbox": { "x": 4, "y": -24, "w": 18, "h": 14 }, "knockback": 2, "hitstop": 35, "shake": 0, "fx": "punch", "sfx": "punch_swing", "hitSfx": "punch_hit", "comboWindow": { "start": 110, "perfectStart": 140, "perfectEnd": 190, "end": 330 } },
+        { "id": "fist_3", "name": "어퍼", "damage": 10, "startup": 70, "active": 70, "duration": 330, "hitbox": { "x": 4, "y": -30, "w": 18, "h": 22 }, "knockback": 10, "hitstop": 70, "shake": 0.004, "fx": "punch_up", "sfx": "punch_swing", "hitSfx": "punch_hit_heavy", "comboWindow": { "start": 170, "perfectStart": 210, "perfectEnd": 270, "end": 450 } }
+      ],
+      "skill": { "id": "fist_skill", "name": "붕권", "damage": 26, "startup": 220, "active": 80, "duration": 600, "dash": 10, "hitbox": { "x": 4, "y": -28, "w": 24, "h": 22 }, "knockback": 30, "hitstop": 150, "shake": 0.014, "fx": "shockwave", "sfx": "punch_charge", "hitSfx": "punch_hit_heavy" }
+    },
+    "tao": {
+      "name": "도술",
+      "color": "#7fd0c4",
+      "attacks": [
+        { "id": "tao_1", "name": "장풍", "damage": 7, "startup": 110, "active": 110, "duration": 450, "hitbox": { "x": 8, "y": -26, "w": 46, "h": 18 }, "knockback": 4, "hitstop": 45, "shake": 0, "fx": "wave", "sfx": "tao_cast", "hitSfx": "tao_hit", "comboWindow": { "start": 260, "perfectStart": 330, "perfectEnd": 405, "end": 640 } },
+        { "id": "tao_2", "name": "회장풍", "damage": 8, "startup": 110, "active": 110, "duration": 450, "hitbox": { "x": 8, "y": -26, "w": 46, "h": 18 }, "knockback": 4, "hitstop": 45, "shake": 0, "fx": "wave", "sfx": "tao_cast", "hitSfx": "tao_hit", "comboWindow": { "start": 260, "perfectStart": 330, "perfectEnd": 405, "end": 640 } },
+        { "id": "tao_3", "name": "기공폭", "damage": 12, "startup": 160, "active": 120, "duration": 540, "hitbox": { "x": 6, "y": -34, "w": 52, "h": 30 }, "knockback": 10, "hitstop": 70, "shake": 0.004, "fx": "burst", "sfx": "tao_cast", "hitSfx": "tao_hit", "comboWindow": { "start": 310, "perfectStart": 380, "perfectEnd": 460, "end": 700 } }
+      ],
+      "skill": { "id": "tao_skill", "name": "부적", "damage": 18, "startup": 180, "active": 0, "duration": 480, "projectile": { "speed": 240, "w": 8, "h": 10, "range": 260 }, "hitbox": { "x": 0, "y": -24, "w": 8, "h": 10 }, "knockback": 10, "hitstop": 90, "shake": 0.005, "fx": "talisman", "sfx": "tao_talisman", "hitSfx": "tao_hit" }
+    }
+  }
+}
