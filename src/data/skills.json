@@ -1,0 +1,14 @@
+{
+  "balance_slash": {
+    "faction": "balance",
+    "name": "균형 베기(임시)",
+    "damage": 10,
+    "comboWindow": { "start": 300, "perfectStart": 450, "perfectEnd": 520, "end": 650 }
+  },
+  "power_strike": {
+    "faction": "power",
+    "name": "무투 일격(임시)",
+    "damage": 18,
+    "comboWindow": { "start": 500, "perfectStart": 700, "perfectEnd": 820, "end": 1000 }
+  }
+}
