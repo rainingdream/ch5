@@ -1,0 +1,21 @@
+{
+  "power": {
+    "name": "힘의 문파",
+    "village": "불의 마을",
+    "pursuit": "강함",
+    "style": "무투",
+    "color": "#c8322a"
+  },
+  "balance": {
+    "name": "균형의 문파",
+    "pursuit": "균형",
+    "style": "도술",
+    "color": "#d8d2c0"
+  },
+  "mimic": {
+    "name": "모방의 문파",
+    "pursuit": "모방",
+    "style": "모방",
+    "color": "#7b4fa8"
+  }
+}

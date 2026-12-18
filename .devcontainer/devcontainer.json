@@ -1,0 +1,12 @@
+{
+  "name": "ch5 (Phaser 3)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Game",
+      "onAutoForward": "openPreview"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "smoke_hill",
+  "steps": [
+    { "type": "hideUI", "ms": 600 },
+    { "type": "zoom", "to": 0.8, "ms": 2500, "wait": false },
+    { "type": "smoke", "on": true },
+    { "type": "wait", "ms": 2500 },
+    { "type": "line", "text": "...바람이 차네.", "ms": 2500 }
+  ],
+  "end": [
+    { "type": "smoke", "on": false },
+    { "type": "zoom", "to": 1, "ms": 1200, "wait": false },
+    { "type": "showUI", "ms": 600 }
+  ]
+}
